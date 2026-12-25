@@ -1,6 +1,6 @@
 {
  "meta": {
-  "coletado_em": "2026-12-24T04:48:24-03:00",
+  "coletado_em": "2026-12-25T04:59:51-03:00",
   "fonte": "https://www.fundamentus.com.br/resultado.php",
   "fonte_nomes": "https://www.fundamentus.com.br/detalhes.php",
   "corte_liquidez": 1000000,
@@ -7185,12 +7185,12 @@
    "liq": 0.0
   },
   {
-   "papel": "SDIA4",
+   "papel": "SDIA3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "SDIA3",
+   "papel": "SDIA4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7775,7 +7775,47 @@
    "liq": 0.0
   },
   {
-   "papel": "VSPT4",
+   "papel": "GPIV33",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "ECIS4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "LECO3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "SFSA3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "JBDU3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "EGGY3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "CBMA4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "SALM3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "VVAX4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7791,6 +7831,11 @@
   },
   {
    "papel": "BSGR3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "VSPT4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7811,11 +7856,6 @@
   },
   {
    "papel": "CCTY3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "SGEN4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7850,22 +7890,7 @@
    "liq": 0.0
   },
   {
-   "papel": "SEBB3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "MSAN3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "GALO3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "BBTG13",
+   "papel": "SGEN4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7890,6 +7915,26 @@
    "liq": 0.0
   },
   {
+   "papel": "SEBB3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "MSAN3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "GALO3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "BBTG13",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
    "papel": "DUFB11",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
@@ -7905,17 +7950,17 @@
    "liq": 0.0
   },
   {
-   "papel": "BBTG11",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
    "papel": "CCHI3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
    "papel": "SALM4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "BBTG11",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7940,11 +7985,6 @@
    "liq": 0.0
   },
   {
-   "papel": "SHUL3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
    "papel": "BERG3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
@@ -7965,7 +8005,7 @@
    "liq": 0.0
   },
   {
-   "papel": "VVAX3",
+   "papel": "SHUL3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7980,22 +8020,12 @@
    "liq": 0.0
   },
   {
+   "papel": "VVAX3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
    "papel": "VSPT3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "SEBB4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "MSAN4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "GALO4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -8025,12 +8055,17 @@
    "liq": 0.0
   },
   {
-   "papel": "BAUH4",
+   "papel": "SEBB4",
    "motivo": "liquidez abaixo do corte",
-   "liq": 23414.1
+   "liq": 0.0
   },
   {
-   "papel": "SGEN3",
+   "papel": "MSAN4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "GALO4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -8055,57 +8090,22 @@
    "liq": 0.0
   },
   {
+   "papel": "BAUH4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 23414.1
+  },
+  {
+   "papel": "SGEN3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
    "papel": "JFAB4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
    "papel": "CCHI4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "SFSA3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "GPIV33",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "ECIS4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "LECO3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "JBDU3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "EGGY3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "CBMA4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "SALM3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "VVAX4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -9075,12 +9075,12 @@
    "liq": 0.0
   },
   {
-   "papel": "AESL3",
+   "papel": "AESL4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "AESL4",
+   "papel": "AESL3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -9120,14 +9120,14 @@
    "liq": 0.0
   },
   {
-   "papel": "TAEE4",
-   "motivo": "outra classe do mesmo emissor e mais liquida (TAEE11)",
-   "liq": 4759540.0
-  },
-  {
    "papel": "TAEE3",
    "motivo": "outra classe do mesmo emissor e mais liquida (TAEE11)",
    "liq": 2175180.0
+  },
+  {
+   "papel": "TAEE4",
+   "motivo": "outra classe do mesmo emissor e mais liquida (TAEE11)",
+   "liq": 4759540.0
   },
   {
    "papel": "CEEB3",
@@ -9380,14 +9380,14 @@
    "liq": 0.0
   },
   {
-   "papel": "EQPA6",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 15.85
-  },
-  {
    "papel": "EQPA7",
    "motivo": "liquidez abaixo do corte",
    "liq": 53.88
+  },
+  {
+   "papel": "EQPA6",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 15.85
   },
   {
    "papel": "ALUP4",
@@ -10160,12 +10160,12 @@
    "liq": 0.0
   },
   {
-   "papel": "BRGE11",
+   "papel": "BRGE5",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "BRGE5",
+   "papel": "BRGE11",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -10450,12 +10450,12 @@
    "liq": 0.0
   },
   {
-   "papel": "PQUN3",
+   "papel": "PQUN4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "PQUN4",
+   "papel": "PQUN3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
