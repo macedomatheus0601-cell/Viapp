@@ -1,6 +1,6 @@
 {
  "meta": {
-  "coletado_em": "2027-01-01T05:51:57-03:00",
+  "coletado_em": "2027-01-02T05:19:18-03:00",
   "fonte": "https://www.fundamentus.com.br/resultado.php",
   "fonte_nomes": "https://www.fundamentus.com.br/detalhes.php",
   "corte_liquidez": 1000000,
@@ -6242,6 +6242,16 @@
  ],
  "eliminados": [
   {
+   "papel": "CLAN3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "MNSA4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
    "papel": "CSTB4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
@@ -6262,12 +6272,12 @@
    "liq": 0.0
   },
   {
-   "papel": "CFLU4",
+   "papel": "CSTB3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "CSTB3",
+   "papel": "CFLU4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -6278,16 +6288,6 @@
   },
   {
    "papel": "PMET3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "CLAN3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "MNSA4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7652,6 +7652,56 @@
    "liq": 1759.49
   },
   {
+   "papel": "INHA3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "PTIP4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "LATS3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "AGEI3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "REPA4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "SEBB4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "MSAN4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "GALO4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "BPAT33",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "TNEP3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
    "papel": "ARPS3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
@@ -7672,27 +7722,12 @@
    "liq": 0.0
   },
   {
-   "papel": "BPAT33",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "TNEP3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "CCHI4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
    "papel": "JFAB4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "SFSA3",
+   "papel": "CCHI4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7712,12 +7747,7 @@
    "liq": 0.0
   },
   {
-   "papel": "CBMA4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "SALM3",
+   "papel": "SFSA3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7732,12 +7762,17 @@
    "liq": 0.0
   },
   {
-   "papel": "VVAX4",
+   "papel": "CBMA4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "VSPT4",
+   "papel": "SALM3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "VVAX4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7757,7 +7792,7 @@
    "liq": 0.0
   },
   {
-   "papel": "CCTY3",
+   "papel": "VSPT4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7773,6 +7808,26 @@
   },
   {
    "papel": "BOVH3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "CCTY3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "ICPI3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "ILLS4",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "TNEP4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7797,17 +7852,17 @@
    "liq": 0.0
   },
   {
-   "papel": "ICPI3",
+   "papel": "DAYC3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "ILLS4",
+   "papel": "ABCB3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "TNEP4",
+   "papel": "PTIP3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7837,17 +7892,7 @@
    "liq": 0.0
   },
   {
-   "papel": "DAYC3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "ABCB3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "PTIP3",
+   "papel": "DUFB11",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7858,11 +7903,6 @@
   },
   {
    "papel": "CLSC6",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "DUFB11",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7882,16 +7922,6 @@
    "liq": 0.0
   },
   {
-   "papel": "VNET3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "SASG3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
    "papel": "PRBC3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
@@ -7902,12 +7932,12 @@
    "liq": 0.0
   },
   {
-   "papel": "CBMA3",
+   "papel": "VNET3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "CMMA4",
+   "papel": "SASG3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7927,7 +7957,12 @@
    "liq": 0.0
   },
   {
-   "papel": "VVAX3",
+   "papel": "CBMA3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
+   "papel": "CMMA4",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -7942,47 +7977,12 @@
    "liq": 0.0
   },
   {
+   "papel": "VVAX3",
+   "motivo": "liquidez abaixo do corte",
+   "liq": 0.0
+  },
+  {
    "papel": "VSPT3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "REPA4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "SEBB4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "MSAN4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "GALO4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "INHA3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "PTIP4",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "LATS3",
-   "motivo": "liquidez abaixo do corte",
-   "liq": 0.0
-  },
-  {
-   "papel": "AGEI3",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
@@ -10052,12 +10052,12 @@
    "liq": 0.0
   },
   {
-   "papel": "BRGE5",
+   "papel": "BRGE11",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
   {
-   "papel": "BRGE11",
+   "papel": "BRGE5",
    "motivo": "liquidez abaixo do corte",
    "liq": 0.0
   },
